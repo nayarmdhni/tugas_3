@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Website</title>
+    <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+<header class="menu">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#section2">Home</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#section3">Biodata</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section4">Portofolio</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">About Website</button>
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Welcome~!</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Website ini dibuat untuk menampilkan biodata dan portofolio pribadi Naya.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+    <section id="section2" class="header">
+        <div class="header-text">
+            <span class="eyebrow">Personal Portfolio</span>
+            <h1>Selamat Datang di Website Saya</h1>
+            <a class="button" href="pelajarilebihlanjut_html">Pelajari lebih lanjut</a>
+        </div>
+        <div class="header-image">
+            <img src="website.jpg" alt="Ilustrasi desain website">
+        </div>
+    </section>
+    <section id="section3" class="biodata">
+        <div class="biodata-title">
+            <h2>About Me</h2>
+            <p>A brief introduction about myself.</p>
+        </div>
+
+        <div class="biodata-grid">
+            <div class="box">
+                <h3>Name</h3><p>Naya Ramadhani</p>
+            </div>
+            <div class="box">
+                <h3>Education</h3><p>Manajemen Keuangan</p>
+            </div>
+            <div class="box">
+                <h3>Instagram</h3><p>naya_rmdhni</p>
+            </div>
+        </div>
+    </section>
+    <section id="section4" class="portfolio">
+        <h2>Portofolio</h2>
+        <div class="card" style="width: 15rem;">
+            <img src="hajime.webp" class="card-img-top" alt="Hajime Umemiya">
+                <div class="card-body">
+                    <h5 class="card-title">Projek 1</h5>
+                    <p class="card-text">Deskripsi Projek 1.</p>
+                    <a href="pelajarilebihlanjut_html" class="btn btn-primary">Go somewhere</a>
+                </div>
+        </div>
+        <div class="card" style="width: 15rem;">
+            <img src="gojo.jpg" class="card-img-top" alt="Satoru Gojo">
+                <div class="card-body">
+                    <h5 class="card-title">Projek 2</h5>
+                    <p class="card-text">Deskripsi Projek 2.</p>
+                    <a href="pelajarilebihlanjut_html" class="btn btn-primary">Go somewhere</a>
+                </div>
+        </div>
+        <div class="card" style="width: 15rem;">
+            <img src="sakura.jpg" class="card-img-top" alt="Haruka Sakura">
+                <div class="card-body">
+                    <h5 class="card-title">Projek 3</h5>
+                    <p class="card-text">Deskripsi Projek 3.</p>
+                    <a href="pelajarilebihlanjut_html" class="btn btn-primary">Go somewhere</a>
+                </div>
+        </div>
+        <div class="card" style="width: 15rem;">
+            <img src="nanami.webp" class="card-img-top" alt="Kento Nanami">
+                <div class="card-body">
+                    <h5 class="card-title">Projek 4</h5>
+                    <p class="card-text">Deskripsi Projek 4.</p>
+                    <a href="pelajarilebihlanjut_html" class="btn btn-primary">Go somewhere</a>
+                </div>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <p>© 2026 Tenaya Farrell Putri Ramadhani</p>
+</footer>
+</body>
+</html>
